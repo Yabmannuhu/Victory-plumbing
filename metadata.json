@@ -1,0 +1,6 @@
+{
+  "name": "Victory Plumbing Services",
+  "description": "Website concept for Victory Plumbing Services in Didsbury, Manchester — reliable local plumbing solutions, service overview, illustrative gallery, and quote enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
